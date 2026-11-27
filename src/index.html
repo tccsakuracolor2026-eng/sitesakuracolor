@@ -1,0 +1,81 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Conheça os produtos e novidades da Sakura Color.">
+  <title>Início | Sakura Color</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/css/index.css" rel="stylesheet">
+</head>
+<body>
+  <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+  <header class="cabecalho">
+    <div class="faixa-superior" aria-hidden="true"></div>
+    <div class="container-fluid linha-cabecalho">
+      <button class="botao-menu" type="button" data-bs-toggle="collapse" data-bs-target="#navegacao" aria-controls="navegacao" aria-expanded="false" aria-label="Abrir ou fechar menu"><span class="icone-menu"></span></button>
+      <a class="marca" href="index.html" aria-label="Sakura Color, início"><img src="assets/images/logo-sakura-cabecalho.png" alt="Sakura Color"></a>
+      <form class="busca" role="search" action="#">
+        <label class="visually-hidden" for="campo-busca">Buscar produtos</label>
+        <input class="form-control" id="campo-busca" type="search" placeholder="Value">
+        <button type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m16 16 4.2 4.2"></path></svg></button>
+      </form>
+      <a class="atalho-cabecalho" href="#atendimento"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 11.5a8.7 8.7 0 0 1-9 8.5 9.5 9.5 0 0 1-4.1-.9L3 20l1.2-4a8.3 8.3 0 0 1-1.5-4.5 8.7 8.7 0 0 1 9-8.5 8.7 8.7 0 0 1 8.8 8.5Z"></path></svg><span>Atendimento</span></a>
+      <a class="atalho-cabecalho" href="#login"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3.2"></circle><path d="M5 20v-2.1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5V20"></path></svg><span>Login</span></a>
+      <a class="atalho-cabecalho" href="#carrinho"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h2l2.5 13h12L21 7H5"></path><circle cx="9" cy="20" r="1"></circle><circle cx="18" cy="20" r="1"></circle></svg><span>Carrinho</span></a>
+    </div>
+    <nav class="collapse container-fluid navegacao" id="navegacao" aria-label="Navegação principal">
+      <a href="index.html" aria-current="page">Início</a><a href="grid.html">Produtos</a><a href="produto.html">Detalhes do produto</a><a href="grid.html">Mais vendidos</a><a href="#novidades">Novas descobertas</a>
+    </nav>
+  </header>
+  <main id="conteudo" class="container-fluid conteudo-principal">
+    <section class="destaque" aria-label="Destaques">
+      <a class="seta-destaque anterior" href="#novidades" aria-label="Destaque anterior"><span aria-hidden="true">‹</span></a>
+      <a class="seta-destaque proxima" href="#mais-vendidos" aria-label="Próximo destaque"><span aria-hidden="true">›</span></a>
+    </section>
+    <nav class="categorias" aria-label="Categorias de produtos">
+      <ul class="lista-categorias list-unstyled mb-0">
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 1"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 2"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 3"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 4"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 5"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 6"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 7"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 8"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 9"><img src="assets/images/placeholder.png" alt=""></a></li>
+        <li><a class="categoria" href="grid.html" aria-label="Categoria 10"><img src="assets/images/placeholder.png" alt=""></a></li>
+      </ul>
+    </nav>
+    <section id="mais-vendidos" class="secao-produtos" aria-labelledby="titulo-vendidos">
+      <h1 class="titulo-secao" id="titulo-vendidos"><a href="grid.html">Mais vendidos</a></h1>
+      <div class="row grade-produtos">
+        <div class="col-12 col-sm-6 col-lg-4"><article class="card cartao-produto h-100"><img src="assets/images/placeholder.png" class="imagem-produto" alt="Imagem do produto"><div class="card-body"><h2 class="card-title">Title</h2><p class="subtitulo-produto">Subtitle</p><p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p><a class="btn botao-produto" href="produto.html">Primary</a></div></article></div>
+        <div class="col-12 col-sm-6 col-lg-4"><article class="card cartao-produto h-100"><img src="assets/images/placeholder.png" class="imagem-produto" alt="Imagem do produto"><div class="card-body"><h2 class="card-title">Title</h2><p class="subtitulo-produto">Subtitle</p><p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p><a class="btn botao-produto" href="produto.html">Primary</a></div></article></div>
+        <div class="col-12 col-sm-6 col-lg-4"><article class="card cartao-produto h-100"><img src="assets/images/placeholder.png" class="imagem-produto" alt="Imagem do produto"><div class="card-body"><h2 class="card-title">Title</h2><p class="subtitulo-produto">Subtitle</p><p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p><a class="btn botao-produto" href="produto.html">Primary</a></div></article></div>
+      </div>
+    </section>
+    <section id="novidades" class="secao-produtos" aria-labelledby="titulo-novidades">
+      <h2 class="titulo-secao" id="titulo-novidades">Novas descobertas</h2>
+      <div class="row grade-produtos">
+        <div class="col-12 col-sm-6 col-lg-4"><article class="card cartao-produto h-100"><img src="assets/images/placeholder.png" class="imagem-produto" alt="Imagem do produto"><div class="card-body"><h3 class="card-title">Title</h3><p class="subtitulo-produto">Subtitle</p><p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p><a class="btn botao-produto" href="produto.html">Primary</a></div></article></div>
+        <div class="col-12 col-sm-6 col-lg-4"><article class="card cartao-produto h-100"><img src="assets/images/placeholder.png" class="imagem-produto" alt="Imagem do produto"><div class="card-body"><h3 class="card-title">Title</h3><p class="subtitulo-produto">Subtitle</p><p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p><a class="btn botao-produto" href="produto.html">Primary</a></div></article></div>
+        <div class="col-12 col-sm-6 col-lg-4"><article class="card cartao-produto h-100"><img src="assets/images/placeholder.png" class="imagem-produto" alt="Imagem do produto"><div class="card-body"><h3 class="card-title">Title</h3><p class="subtitulo-produto">Subtitle</p><p class="card-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p><a class="btn botao-produto" href="produto.html">Primary</a></div></article></div>
+      </div>
+    </section>
+  </main>
+  <footer class="rodape" id="atendimento">
+    <div class="container-fluid rodape-conteudo">
+      <a href="index.html" class="marca-rodape" aria-label="Sakura Color, início"><img src="assets/images/logo-sakura-rodape.png" alt="Sakura Color"></a>
+      <section class="redes-sociais" aria-labelledby="titulo-redes"><h2 id="titulo-redes">Acompanhe a gente</h2><div><a href="#facebook" aria-label="Facebook">f</a><a href="#tiktok" aria-label="TikTok">♪</a><a href="#instagram" aria-label="Instagram">◎</a></div></section>
+      <section class="atendimento" aria-labelledby="titulo-atendimento"><h2 id="titulo-atendimento">Atendimento ao cliente</h2><a href="mailto:contato@sakuracolor.com.br">Contate-nos</a><a href="#pagamento">Método de pagamento</a><a href="#cupons">Política de cupons</a><a href="#faq">Perguntas frequentes</a></section>
+      <form class="formulario-noticias" action="#" aria-labelledby="titulo-noticias"><h2 id="titulo-noticias">Cadastre-se para receber notícias<br>Sakura Color.</h2><label class="visually-hidden" for="nome-noticias">Nome</label><input class="form-control" id="nome-noticias" name="nome" type="text" placeholder="Nome"></form>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
