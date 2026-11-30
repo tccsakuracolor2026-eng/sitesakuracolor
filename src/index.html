@@ -60,12 +60,30 @@
   </div>
 
   <main id="conteudo" class="container-fluid conteudo-principal">
-    <section class="destaque" aria-label="Destaques">
-      <a class="seta-destaque anterior" href="#novidades" aria-label="Destaque anterior"><span
-          aria-hidden="true">‹</span></a>
-      <a class="seta-destaque proxima" href="#mais-vendidos" aria-label="Próximo destaque"><span
-          aria-hidden="true">›</span></a>
+    
+
+    <section id="carrosselDestaque" class="destaque carousel slide" data-bs-ride="carousel" aria-label="Destaques">
+      <div class="carousel-inner h-100 w-100">
+        <div class="carousel-item active h-100">
+          <img src="assets/images/foto banner 1.jpeg" class="imagem-destaque" alt="Destaque 1">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="assets/images/foto banner 1.jpeg" class="imagem-destaque" alt="Destaque 2">
+        </div>
+        <div class="carousel-item h-100">
+          <img src="assets/images/foto banner 1.jpeg" class="imagem-destaque" alt="Destaque 3">
+        </div>
+      </div>
+
+      <button class="seta-destaque anterior" type="button" data-bs-target="#carrosselDestaque" data-bs-slide="prev" aria-label="Destaque anterior">
+        <span aria-hidden="true">‹</span>
+      </button>
+      <button class="seta-destaque proxima" type="button" data-bs-target="#carrosselDestaque" data-bs-slide="next" aria-label="Próximo destaque">
+        <span aria-hidden="true">›</span>
+      </button>
     </section>
+
+    
     <nav class="categorias" aria-label="Categorias de produtos">
       <ul class="lista-categorias list-unstyled mb-0">
         <li><a class="categoria" href="grid.html" aria-label="Categoria 1"><img src="assets/images/placeholder.png"

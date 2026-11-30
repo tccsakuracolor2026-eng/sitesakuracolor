@@ -8,6 +8,32 @@
     --cor-roxa: #7250aa;
 }
 
+.seta-destaque {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    width: 2.5rem;
+    height: 3rem;
+    display: grid;
+    place-items: center;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.seta-destaque.anterior {
+    left: 0;
+}
+
+.seta-destaque.proxima {
+    right: 0;
+}
+
+
 * {
     box-sizing: border-box;
 }
